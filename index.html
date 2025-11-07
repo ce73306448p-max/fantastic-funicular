@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>에코스토리 : 지구를 위한 한 문장</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&family=Nanum+Myeongjo&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Serif KR', serif;
+      background: linear-gradient(180deg, #e8f9e9, #f8f9ff, #fff8f0);
+      color: #333;
+      scroll-behavior: smooth;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 10vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1.2s ease, transform 1.2s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      margin-bottom: 20px;
+      color: #265d39;
+      letter-spacing: -1px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #2f5d50;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: #444;
+      margin-bottom: 25px;
+    }
+
+    .highlight {
+      background: rgba(95, 170, 100, 0.1);
+      padding: 3px 6px;
+      border-radius: 6px;
+    }
+
+    blockquote {
+      font-family: 'Nanum Myeongjo', serif;
+      font-size: 1.2rem;
+      color: #2d4037;
+      background: rgba(255,255,255,0.7);
+      border-left: 4px solid #3fae4d;
+      padding: 15px 25px;
+      margin: 30px 0;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 0;
+      color: #777;
+      background: #f5f5f5;
+      font-size: 0.9rem;
+    }
+
+    .divider {
+      width: 40px;
+      height: 2px;
+      background: #3fae4d;
+      margin: 20px 0 40px;
+    }
+
+    @keyframes fadeBg {
+      0% { background: linear-gradient(180deg, #e8f9e9, #f8f9ff); }
+      50% { background: linear-gradient(180deg, #f8f9ff, #fff8f0); }
+      100% { background: linear-gradient(180deg, #fff8f0, #e8f9e9); }
+    }
+
+    body {
+      animation: fadeBg 20s ease-in-out infinite alternate;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="visible">
+    <h1>에코스토리 : 지구를 위한 한 문장</h1>
+    <div class="divider"></div>
+    <p><span class="highlight">문예창작학과의 시선으로</span> 환경문제를 다시 바라봅니다.<br>
+    정보가 아닌 감정으로, 이성보다 언어로.  
+    ‘한 문장’이 지구를 기억하게 하는 힘이 될 수 있다고 믿습니다.</p>
+  </section>
+
+  <section>
+    <h2>1️⃣ 문제의식</h2>
+    <p>나는 사람들이 환경문제를 ‘정보’로만 인식하고 ‘감정’으로는 느끼지 못하는 현실에 주목했다.<br>
+    기후위기나 생태파괴가 너무 익숙해진 시대,  
+    사람들은 환경문제를 ‘나와 상관없는 일’로 여기고 있었다.</p>
+
+    <blockquote>“감정이 사라진 환경 담론은, 살아 있는 문장이 아니다.”</blockquote>
+
+    <p>이 문제를 해결하는 일은 단순한 생태 보존을 넘어서  
+    <strong>‘인간의 감수성 회복’</strong>이라는 의미를 가진다.  
+    공감이 없으면 행동도 없다. 그래서 나는 감정을 다시 불러오는 방법을 찾고 싶었다.</p>
+  </section>
+
+  <section>
+    <h2>2️⃣ 핵심 아이디어</h2>
+    <p>문예창작학과의 본질은 <strong>‘언어로 공감을 설계하는 능력’</strong>에 있다.  
+    그래서 나는 사람들이 자연에 대한 감정을 짧은 문장으로 기록하는  
+    감정 기반 플랫폼 <strong>‘에코스토리(Eco Story)’</strong>를 제시했다.</p>
+
+    <blockquote>“나무는 오래된 시인이었다. 바람이 그 시를 읽는다.”<br>
+    “오늘의 하늘은, 미안하다고 속삭였다.”</blockquote>
+
+    <p>누군가는 죄책감을, 누군가는 위로를, 또 누군가는 다짐을 남긴다.<br>
+    그 문장들은 모여 하나의 감정 지도를 만든다.  
+    문예창작의 언어 감수성이 바로 그 공감의 다리를 놓는다.</p>
+  </section>
+
+  <section>
+    <h2>3️⃣ 웹페이지 구현 내용</h2>
+    <p><strong>에코스토리 웹페이지</strong>는 감정이 흐르는 서사 구조로 구성했다.</p>
+
+    <ul style="list-style:none; text-align:left; margin:20px auto; max-width:600px; font-size:1rem;">
+      <li>• <b>메인화면</b> — 한 문장으로 환경 감수성을 여는 서정적 소개</li>
+      <li>• <b>문장 입력 섹션</b> — 사용자가 자신의 감정을 짧은 문장으로 기록</li>
+      <li>• <b>문장 예시</b> — 감정의 언어로 구성된 세 문장 카드</li>
+      <li>• <b>스크롤형 구조</b> — 부드럽게 전환되며 한 편의 수필처럼 읽히는 인터페이스</li>
+    </ul>
+
+    <blockquote>“기술이 감정을 품을 때, 환경문제는 다시 인간의 이야기로 돌아온다.”</blockquote>
+
+    <p>기술적으로는 간단한 HTML·CSS 기반으로 제작했지만,  
+    글의 리듬감과 시각적 여백을 고려해 감정의 흐름이 느껴지도록 했다.<br>
+    사용자 데이터를 저장하거나 공유하는 기능은 구현하지 못했지만,  
+    ‘느낌이 남는 페이지’를 만드는 것이 목표였다.</p>
+  </section>
+
+  <section>
+    <h2>4️⃣ 성찰</h2>
+    <p>이번 프로젝트를 통해 나는 문예창작이 단순히 글을 쓰는 전공이 아니라  
+    <strong>‘감정과 사회를 연결하는 창작의 기술’</strong>임을 알게 되었다.</p>
+
+    <p>환경문제는 과학적 데이터만으로는 해결되지 않는다.  
+    결국 사람의 마음이 움직여야 세상이 바뀐다.  
+    나는 그 마음을 움직이는 ‘언어’를 배우고 있다는 사실이 자랑스러웠다.</p>
+
+    <blockquote>“글은 세상을 바꿀 수 있다.”  
+    그 말이 수사가 아니라, 실천이 될 수 있음을 느꼈다.</blockquote>
+  </section>
+
+  <footer>
+    © 2025 에코스토리 | 문예창작학과 X 환경 감수성 프로젝트
+  </footer>
+
+  <script>
+    // 스크롤 시 섹션 부드럽게 등장
+    const sections = document.querySelectorAll('section');
+    const options = { threshold: 0.2 };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+        }
+      });
+    }, options);
+
+    sections.forEach(section => observer.observe(section));
+  </script>
+
+</body>
+</html>
